@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" role="img" aria-label="Cascade Island">
+  <circle cx="28" cy="28" r="24" stroke="#C5A059" stroke-width="0.95" stroke-opacity="0.8"/>
+  <path d="M14.5 34C19.2 30.2 24 29 28 29C32 29 36.8 30.2 41.5 34" stroke="#C5A059" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M17.5 38.2C21.2 35.8 24.6 34.8 28 34.8C31.4 34.8 34.8 35.8 38.5 38.2" stroke="#C5A059" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.82"/>
+  <path d="M22.5 41.8C24.5 40.6 26.3 40.1 28 40.1C29.7 40.1 31.5 40.6 33.5 41.8" stroke="#C5A059" stroke-width="0.8" stroke-linecap="round" stroke-opacity="0.65"/>
+  <path d="M28 29V16" stroke="#C5A059" stroke-width="1" stroke-linecap="round"/>
+  <path d="M28 20C23.5 17.5 19.8 18.8 17.5 22.5" stroke="#C5A059" stroke-width="0.95" stroke-linecap="round"/>
+  <path d="M28 20C32.5 17.5 36.2 18.8 38.5 22.5" stroke="#C5A059" stroke-width="0.95" stroke-linecap="round"/>
+  <circle cx="28" cy="12.5" r="1.2" fill="#C5A059"/>
+  <text x="66" y="29" fill="#071C35" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="4.2">CASCADE ISLAND</text>
+  <text x="67" y="42" fill="#6F706B" font-family="system-ui, sans-serif" font-size="7.5" letter-spacing="3.8">PRIVATE BACKWATER SANCTUARY</text>
+</svg>

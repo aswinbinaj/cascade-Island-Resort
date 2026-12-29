@@ -1,0 +1,311 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand colour palette — Cascade Island (harmonized with official crest) */
+  --color-midnight-navy: #06172E;
+  --color-navy-deep: #041021;
+  --color-navy-soft: #0E2544;
+  --color-champagne-gold: #C79E4C;
+  --color-gold-muted: #9C762B;
+  --color-warm-ivory: #F8F5EE;
+  --color-ivory-deep: #EFEAE0;
+  --color-pure-white: #FFFFFF;
+  --color-forest-green: #163026;
+  --color-forest-deep: #0F231B;
+  --color-backwater-blue: #2F6E8F;
+  --color-charcoal: #1A1D1B;
+  --color-muted-grey: #484B46;
+  --color-soft-beige: #DDD6C8;
+
+  /* Typography — Newsreader & Source Sans 3 (distinctive, warm, highly readable) */
+  --font-serif: var(--font-newsreader), "Newsreader", Georgia, serif;
+  --font-sans: var(--font-source-sans), "Source Sans 3", system-ui, -apple-system, sans-serif;
+
+  /* Spacing helpers */
+  --max-width-editorial: 1440px;
+}
+
+:root {
+  --bg-primary: #F8F5EE;
+  --bg-secondary: #FFFFFF;
+  --bg-navy: #06172E;
+  --bg-forest: #163026;
+  --text-primary: #1A1D1B;
+  --text-secondary: #484B46;
+  --accent-gold: #C79E4C;
+  --accent-blue: #2F6E8F;
+  --border-beige: #DDD6C8;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  line-height: 1.72;
+  font-size: clamp(1rem, 0.96rem + 0.14vw, 1.0625rem);
+}
+
+/* Editorial typography fluid scales */
+.font-display {
+  font-family: var(--font-serif);
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+.font-serif {
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+.type-price {
+  font-family: var(--font-sans);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.type-hero {
+  font-family: var(--font-serif);
+  font-size: clamp(2.6rem, 1.85rem + 3.2vw, 4.95rem);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -0.018em;
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+.type-page {
+  font-family: var(--font-serif);
+  font-size: clamp(2.3rem, 1.7rem + 2.2vw, 4rem);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+.type-section {
+  font-family: var(--font-serif);
+  font-size: clamp(1.95rem, 1.45rem + 1.6vw, 3.1rem);
+  line-height: 1.16;
+  font-weight: 500;
+  letter-spacing: -0.012em;
+  font-variant-numeric: lining-nums proportional-nums;
+  text-wrap: balance;
+}
+
+.type-subheading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 1.25rem + 0.85vw, 2.05rem);
+  line-height: 1.24;
+  font-weight: 500;
+  letter-spacing: -0.008em;
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+.type-card {
+  font-family: var(--font-serif);
+  font-size: clamp(1.32rem, 1.18rem + 0.4vw, 1.68rem);
+  line-height: 1.26;
+  font-weight: 500;
+  letter-spacing: -0.004em;
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+.type-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Consistent editorial container spacing */
+.editorial-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .editorial-container {
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .editorial-container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .editorial-container {
+    padding-left: 4.5rem;
+    padding-right: 4.5rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .editorial-container {
+    padding-left: 5.5rem;
+    padding-right: 5.5rem;
+  }
+}
+
+/* Full-bleed horizontal carousel aligned exactly with .editorial-container */
+.editorial-bleed-track {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  scroll-padding-left: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .editorial-bleed-track {
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+    scroll-padding-left: 1.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .editorial-bleed-track {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+    scroll-padding-left: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .editorial-bleed-track {
+    padding-left: 4.5rem;
+    padding-right: 4.5rem;
+    scroll-padding-left: 4.5rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .editorial-bleed-track {
+    padding-left: max(5.5rem, calc((100% - 1440px) / 2 + 5.5rem));
+    padding-right: max(5.5rem, calc((100% - 1440px) / 2 + 5.5rem));
+    scroll-padding-left: max(5.5rem, calc((100% - 1440px) / 2 + 5.5rem));
+  }
+}
+
+.section-pad {
+  padding-top: 3.75rem;
+  padding-bottom: 3.75rem;
+}
+
+@media (min-width: 768px) {
+  .section-pad {
+    padding-top: 5.75rem;
+    padding-bottom: 5.75rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section-pad {
+    padding-top: 7.5rem;
+    padding-bottom: 7.5rem;
+  }
+}
+
+/* Clean flat limestone surface (no artificial dot-grain overlay) */
+.surface-paper {
+  background-color: #F8F5EE;
+}
+
+/* Subtle hairline separator */
+.hairline {
+  height: 1px;
+  background-color: #E4DED2;
+}
+
+.hairline-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(197, 160, 89, 0.55), transparent);
+}
+
+/* Editorial underline link animation */
+.link-editorial {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.25rem;
+}
+
+.link-editorial::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+  opacity: 0.55;
+}
+
+.link-editorial:hover::after {
+  transform: scaleX(0.4);
+  opacity: 1;
+}
+
+/* Selection style */
+::selection {
+  background-color: #071C35;
+  color: #FAF7F0;
+}
+
+/* Hide scrollbars cleanly where used for horizontal strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 1.5px solid #C5A059;
+  outline-offset: 3px;
+}
+
+/* Full-viewport hero height with progressive fallbacks for every mobile browser */
+.hero-viewport {
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+}
+
+/* Crisp printable itinerary styling */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+  .print-clean {
+    box-shadow: none !important;
+    border-color: #E4DED2 !important;
+    padding: 0 !important;
+  }
+}
