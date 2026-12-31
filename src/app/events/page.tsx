@@ -11,7 +11,7 @@ export const metadata = createPageMetadata({
   title: "Events & Celebrations",
   description:
     "Host intimate weddings, milestone gatherings, and private executive retreats framed by calm Kerala backwaters at Cascade Island.",
-  image: "/images/dining-waterfront.jpg",
+  image: "/images/property/twilight-heart-view.jpg",
 });
 
 export default function EventsPage() {
@@ -25,8 +25,8 @@ export default function EventsPage() {
           </>
         }
         description="An intimate island setting imagined for destination weddings, milestone dinners, and unhurried leadership retreats."
-        image="/images/dining-waterfront.jpg"
-        imageAlt="Candlelit waterfront pavilion prepared for a private celebration"
+        image="/images/property/river-palms-view.jpg"
+        imageAlt="Scenic Kerala backwater river and palm-lined grounds at Cascade Island"
       />
 
       <section className="section-pad surface-paper">

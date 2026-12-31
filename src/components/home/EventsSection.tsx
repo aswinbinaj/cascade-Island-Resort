@@ -1,4 +1,5 @@
 import { EditorialImage } from "@/components/ui/EditorialImage";
+import { FlowParallax } from "@/components/ui/FlowParallax";
 import { ButtonLink } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -7,14 +8,16 @@ export function EventsSection() {
     <section className="section-pad bg-midnight-navy text-warm-ivory overflow-hidden">
       <div className="editorial-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          <Reveal className="lg:col-span-6">
-            <EditorialImage
-              src="/images/dining-waterfront.jpg"
-              alt="Candlelit waterfront pavilion prepared for an intimate island celebration"
-              aspectClass="aspect-[4/3] lg:aspect-[5/4]"
-              className="bg-navy-deep"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-            />
+          <Reveal subtleScale className="lg:col-span-6">
+            <FlowParallax offset={14}>
+              <EditorialImage
+                src="/images/property/twilight-heart-view.jpg"
+                alt="Illuminated waterfront heart sculpture glowing beside the calm backwaters at twilight"
+                aspectClass="aspect-[4/5] max-h-[600px] mx-auto lg:mx-0 lg:max-w-[520px]"
+                className="bg-navy-deep"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            </FlowParallax>
           </Reveal>
 
           <Reveal delay={0.1} className="lg:col-span-6 lg:pl-6">

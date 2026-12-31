@@ -60,7 +60,7 @@ export const OFFER_PACKAGES: OfferPackage[] = [
     samplePriceInr: 500,
     priceNote: "Boating min + GST · Kayaking ₹200/person",
     validity: "Advance confirmation advised",
-    image: "/images/exp-houseboat.jpg",
+    image: "/images/property/kayaks-shore.jpg",
     bookingType: "day-visit",
     featured: true,
   },

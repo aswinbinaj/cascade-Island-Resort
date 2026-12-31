@@ -54,7 +54,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     name: "Seafood Items",
     subtitle: "Cascade Flavour",
     servingHours: "Lunch & Dinner",
-    heroImage: "/images/dining-waterfront.jpg",
+    heroImage: "/images/property/dining-hall.jpg",
     description:
       "Aromatic spices with cascade flavour — freshly prepared prawns, squid, oyster, crab, and backwater curries.",
     pdfAvailable: false,
@@ -108,7 +108,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     name: "Nature's Drink (Kallu)",
     subtitle: "Traditional Infusions",
     servingHours: "Subject to Availability",
-    heroImage: "/images/dining-waterfront.jpg",
+    heroImage: "/images/property/courtyard-huts.jpg",
     description:
       "Classic and fruit-infused varieties served chilled in true Kerala backwater tradition.",
     pdfAvailable: false,

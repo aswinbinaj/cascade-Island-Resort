@@ -29,7 +29,7 @@ export const ENTIRE_RESORT_BUYOUT: AvailabilityResult = {
   category: "Entire Resort",
   description:
     "Reserve all island pavilions, waterfront decks, dining spaces, and private backwater jetties exclusively for your family gathering, milestone celebration, or executive retreat. (Sample configuration pending final resort confirmation.)",
-  image: "/images/villa-estate.jpg",
+  image: "/images/property/river-palms-view.jpg",
   maxGuests: 24,
   amenities: [
     "All Private Pavilions & Suites",
@@ -51,7 +51,7 @@ export const PRIVATE_EVENT_OPTION: AvailabilityResult = {
   category: "Private Event Enquiry",
   description:
     "A bespoke demonstration proposal covering waterfront ceremonies, candlelit banquet dining, floral styling coordination, and guest boat transfers. Final scope and pricing are confirmed individually.",
-  image: "/images/dining-waterfront.jpg",
+  image: "/images/property/dining-hall.jpg",
   maxGuests: 80,
   amenities: [
     "Backwater Lawn & Pavilion Access",

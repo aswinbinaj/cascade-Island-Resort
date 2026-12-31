@@ -38,7 +38,7 @@ export const FACILITIES: Facility[] = [
     description:
       "Fresh Kerala seafood, live-grilled fish, meat roasts, traditional meals, and drinks served on-site. Outside food and alcohol are not permitted.",
     hours: "All-Day Service",
-    image: "/images/dining-waterfront.jpg",
+    image: "/images/property/dining-hall.jpg",
     details: [
       "Seafood Platter (₹3,990/-) & Live Grilled Fish",
       "Vegetarian & non-vegetarian choices",
@@ -53,7 +53,7 @@ export const FACILITIES: Facility[] = [
     description:
       "Step straight onto the backwaters with guided boating and calm canal kayaking available for guests.",
     hours: "Daylight Hours",
-    image: "/images/exp-houseboat.jpg",
+    image: "/images/property/jetty-sunset.jpg",
     details: [
       "Boating: ₹500 + GST minimum · ₹100 + GST per extra person",
       "Kayaking: ₹200 per person",

@@ -6,7 +6,7 @@ export function createPageMetadata(opts: {
   description: string;
   image?: string;
 }): Metadata {
-  const image = opts.image ?? "/images/hero-backwater.jpg";
+  const image = opts.image ?? "/images/property/lagoon-aerial.jpg";
   return {
     title: opts.title,
     description: opts.description,

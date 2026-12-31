@@ -12,7 +12,7 @@ export const EVENT_OCCASIONS: EventOccasion[] = [
       "Traditional wooden boat arrival for the couple",
       "Bespoke Kerala & coastal banquet menus",
     ],
-    image: "/images/dining-waterfront.jpg",
+    image: "/images/property/twilight-heart-view.jpg",
   },
   {
     id: "evt-celebrations",
@@ -25,7 +25,7 @@ export const EVENT_OCCASIONS: EventOccasion[] = [
       "Custom tasting menus with local ingredients",
       "Optional classical acoustic performances",
     ],
-    image: "/images/villa-waterfront.jpg",
+    image: "/images/property/dining-hall.jpg",
   },
   {
     id: "evt-retreats",
@@ -38,6 +38,6 @@ export const EVENT_OCCASIONS: EventOccasion[] = [
       "Shaded pavilion meeting spaces with calm views",
       "Restorative kayaking & sunset cruise breaks",
     ],
-    image: "/images/villa-estate.jpg",
+    image: "/images/property/river-palms-view.jpg",
   },
 ];

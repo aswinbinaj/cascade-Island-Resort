@@ -45,6 +45,17 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Soft vertical tonal transitions for seamless section flow */
+.surface-flow-to-white {
+  background: linear-gradient(180deg, #F8F5EE 0%, #FFFFFF 120px, #FFFFFF 100%);
+}
+
 body {
   font-family: var(--font-sans);
   background-color: var(--bg-primary);

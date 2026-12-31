@@ -11,7 +11,7 @@ export function OffersSection() {
   const featured = OFFER_PACKAGES.filter((p) => p.featured).slice(0, 3);
 
   return (
-    <section className="section-pad bg-pure-white border-t border-soft-beige/80">
+    <section className="section-pad surface-flow-to-white">
       <div className="editorial-container">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <SectionHeading

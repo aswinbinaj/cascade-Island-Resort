@@ -12,7 +12,7 @@ export const metadata = createPageMetadata({
   title: "Offers & Packages",
   description:
     "Explore sample multi-night escapes, day-visit retreats, and exclusive island buyout packages at Cascade Island.",
-  image: "/images/villa-lagoon.jpg",
+  image: "/images/property/lagoon-aerial.jpg",
 });
 
 export default function OffersPage() {
@@ -26,8 +26,8 @@ export default function OffersPage() {
           </>
         }
         description="Thoughtfully composed sample stays, sunlit day visits, and exclusive full-island buyouts."
-        image="/images/villa-estate.jpg"
-        imageAlt="Private heritage island residence overlooking calm reflecting courtyard"
+        image="/images/property/river-palms-view.jpg"
+        imageAlt="Scenic view of Cascade Island backwaters and palm-lined riverbanks"
       />
 
       <section className="section-pad surface-paper">

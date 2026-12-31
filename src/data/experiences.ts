@@ -16,10 +16,10 @@ export const EXPERIENCES: Experience[] = [
       "Pricing is straightforward and transparent: ₹500 + GST minimum charge, and ₹100 + GST for each extra person joining the ride.",
       "You can request boating directly during your room booking or arrange it with our desk upon arrival.",
     ],
-    heroImage: "/images/exp-houseboat.jpg",
+    heroImage: "/images/property/fishing-net-dusk.jpg",
     gallery: [
-      { src: "/images/exp-houseboat.jpg", alt: "Calm Kerala backwater boating experience" },
-      { src: "/images/villa-lagoon.jpg", alt: "Peaceful waterfront views from the stay" },
+      { src: "/images/property/fishing-net-dusk.jpg", alt: "Traditional Chinese fishing net over tranquil reflective backwaters at Cascade Island" },
+      { src: "/images/property/jetty-sunset.jpg", alt: "Sunlit backwater channel and floating boat jetty at Cascade Island" },
     ],
     highlights: [
       "Minimum boating charge: ₹500 + GST",
@@ -49,10 +49,10 @@ export const EXPERIENCES: Experience[] = [
       "For guests who love quiet exploration close to the water, kayaking offers the simplest way to experience Kerala's calm inner canals.",
       "Rates are fixed clearly at ₹200 per person. Add kayaking when booking your room or request a session during your stay.",
     ],
-    heroImage: "/images/exp-kayaking.jpg",
+    heroImage: "/images/property/kayaks-shore.jpg",
     gallery: [
-      { src: "/images/exp-kayaking.jpg", alt: "Kayaking along narrow shaded backwater canal" },
-      { src: "/images/island-welcome.jpg", alt: "Green tropical surroundings beside the water" },
+      { src: "/images/property/kayaks-shore.jpg", alt: "Two kayaks resting beside mangroves at the edge of Cascade Island backwaters" },
+      { src: "/images/property/lagoon-aerial.jpg", alt: "Calm emerald backwaters framed by mangroves" },
     ],
     highlights: [
       "Simple flat rate: ₹200 per person",
@@ -82,10 +82,10 @@ export const EXPERIENCES: Experience[] = [
       "Our on-site restaurant takes care of dining throughout your stay with fresh Kerala-inspired dishes and comforting everyday meals.",
       "To maintain cleanliness, hygiene, and a peaceful home stay environment, outside food and outside alcohol are not allowed on the property.",
     ],
-    heroImage: "/images/dining-waterfront.jpg",
+    heroImage: "/images/property/dining-hall.jpg",
     gallery: [
-      { src: "/images/dining-waterfront.jpg", alt: "On-site restaurant pavilion beside the water" },
-      { src: "/images/cuisine-kerala-feast.jpg", alt: "Traditional Kerala coastal meal" },
+      { src: "/images/property/dining-hall.jpg", alt: "Panoramic on-site restaurant hall overlooking the backwaters at Cascade Island" },
+      { src: "/images/property/courtyard-huts.jpg", alt: "Tiled-roof courtyard dining huts surrounded by palms" },
     ],
     highlights: [
       "Convenient on-site dining for all guests",

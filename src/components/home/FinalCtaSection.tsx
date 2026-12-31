@@ -6,8 +6,8 @@ export function FinalCtaSection() {
   return (
     <section className="relative w-full py-28 md:py-40 overflow-hidden bg-midnight-navy">
       <Image
-        src="/images/exp-houseboat.jpg"
-        alt="Calm golden sunrise reflecting across Kerala backwaters with a traditional wooden boat"
+        src="/images/property/fishing-net-dusk.jpg"
+        alt="Traditional Chinese fishing net over tranquil reflective backwaters at Cascade Island"
         fill
         sizes="100vw"
         className="object-cover object-center opacity-70"

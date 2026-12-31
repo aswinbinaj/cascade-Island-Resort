@@ -40,7 +40,7 @@ export function BookingSummary({ selection }: BookingSummaryProps) {
     selection.bookingType === "entire-resort"
       ? "/images/rooms/room-grey-spacious.jpg"
       : selection.bookingType === "day-visit"
-        ? "/images/exp-houseboat.jpg"
+        ? "/images/property/fishing-net-dusk.jpg"
         : "/images/rooms/room-blue-king-ac.jpg";
 
   const summaryBody = (

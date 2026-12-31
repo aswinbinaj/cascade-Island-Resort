@@ -15,7 +15,7 @@ export default function PrivacyPage() {
         eyebrow="Legal & Privacy"
         title="Privacy Policy"
         description="How this demonstration website handles local browser preferences and session form previews."
-        image="/images/hero-backwater.jpg"
+        image="/images/property/lagoon-aerial.jpg"
         imageAlt="Cascade Island tranquil water view"
         compact
       />

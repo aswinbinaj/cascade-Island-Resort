@@ -9,7 +9,7 @@ export const metadata = createPageMetadata({
   title: "Contact",
   description:
     "Connect with Cascade Island concierge placeholders, preview general and reservation enquiries, and explore arrival guidance.",
-  image: "/images/hero-backwater.jpg",
+  image: "/images/property/lagoon-aerial.jpg",
 });
 
 export default function ContactPage() {
@@ -23,8 +23,8 @@ export default function ContactPage() {
           </>
         }
         description="Placeholder contact details and demonstration enquiry interfaces ready to be connected to Cascade Island's verified desk."
-        image="/images/villa-waterfront.jpg"
-        imageAlt="Lantern-lit waterfront deck of Cascade Island at twilight"
+        image="/images/property/jetty-sunset.jpg"
+        imageAlt="Sunlit backwater channel and floating boat jetty beside Cascade Island"
         compact
       />
 

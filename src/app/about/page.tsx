@@ -12,7 +12,7 @@ export const metadata = createPageMetadata({
   title: "About the Island",
   description:
     "Explore the philosophy, Kerala architectural heritage, and natural serenity that shape Cascade Island.",
-  image: "/images/island-welcome.jpg",
+  image: "/images/property/river-palms-view.jpg",
 });
 
 const PILLARS = [
@@ -47,8 +47,8 @@ export default function AboutPage() {
           </>
         }
         description="Cascade Island is envisioned as an intimate Kerala-inspired retreat shaped by natural light, heritage timber, and restorative stillness."
-        image="/images/island-welcome.jpg"
-        imageAlt="Palm-shaded laterite stone pathway leading to a carved Kerala timber pavilion"
+        image="/images/property/river-palms-view.jpg"
+        imageAlt="Palm-framed elevated view over the winding Kerala backwaters at Cascade Island"
       />
 
       <section className="section-pad surface-paper">
@@ -74,9 +74,9 @@ export default function AboutPage() {
 
             <Reveal delay={0.1} className="lg:col-span-6">
               <EditorialImage
-                src="/images/villa-estate.jpg"
-                alt="Heritage Kerala pavilions gathered around a tranquil courtyard reflecting pool"
-                aspectClass="aspect-[4/3]"
+                src="/images/property/waterfront-gate.jpg"
+                alt="Rustic laterite-stone and tiled Kerala gateway framing the calm backwaters at Cascade Island"
+                aspectClass="aspect-[3/4] max-h-[560px]"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </Reveal>
@@ -120,8 +120,8 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <Reveal className="lg:col-span-7">
               <EditorialImage
-                src="/images/exp-houseboat.jpg"
-                alt="Traditional Kerala wooden vessel gliding across misty emerald backwaters"
+                src="/images/property/fishing-net-dusk.jpg"
+                alt="Traditional Chinese fishing net suspended above reflective Kerala backwaters at Cascade Island"
                 aspectClass="aspect-[16/10]"
                 sizes="(max-width: 1024px) 100vw, 58vw"
               />

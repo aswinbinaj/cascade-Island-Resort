@@ -13,7 +13,7 @@ export const metadata = createPageMetadata({
   title: "Dining",
   description:
     "Discover authentic Kerala coastal cuisine, lantern-lit waterfront dining, and curated seasonal menus at Cascade Island.",
-  image: "/images/dining-waterfront.jpg",
+  image: "/images/property/dining-hall.jpg",
 });
 
 export default function DiningPage() {
@@ -27,8 +27,8 @@ export default function DiningPage() {
           </>
         }
         description="Honouring Kerala's heirloom coastal kitchens, gentle wood-smoke, stone-ground spices, and morning lagoon harvests."
-        image="/images/dining-waterfront.jpg"
-        imageAlt="Open-air waterfront dining pavilion lit softly at dusk"
+        image="/images/property/dining-hall.jpg"
+        imageAlt="Panoramic covered dining hall at Cascade Island overlooking the calm backwaters"
       />
 
       <section className="section-pad surface-paper">
@@ -59,19 +59,19 @@ export default function DiningPage() {
 
             <Reveal delay={0.1} className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
               <EditorialImage
-                src="/images/cuisine-breakfast.jpg"
-                alt="Morning verandah breakfast with South Indian filter coffee"
+                src="/images/property/bamboo-pergola.jpg"
+                alt="Shaded bamboo and palm garden dining walkway at Cascade Island"
                 aspectClass="aspect-[3/4]"
               />
               <div className="space-y-5 sm:pt-10">
                 <EditorialImage
-                  src="/images/cuisine-kerala-feast.jpg"
-                  alt="Karimeen pollichathu wrapped in charred banana leaf with lacy appam"
+                  src="/images/property/courtyard-huts.jpg"
+                  alt="Tiled-roof courtyard dining huts framed by palm fronds"
                   aspectClass="aspect-[4/3]"
                 />
                 <EditorialImage
-                  src="/images/cuisine-seafood-dessert.jpg"
-                  alt="Tender coconut panna cotta drizzled with palm jaggery caramel"
+                  src="/images/cuisine-kerala-feast.jpg"
+                  alt="Illustrative Kerala coastal seafood feast"
                   aspectClass="aspect-[4/3]"
                 />
               </div>

@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { EditorialImage } from "@/components/ui/EditorialImage";
+import { FlowParallax } from "@/components/ui/FlowParallax";
 import { Reveal } from "@/components/ui/Reveal";
 
 export function WelcomeSection() {
@@ -73,22 +74,29 @@ export function WelcomeSection() {
 
           {/* Asymmetrical Layered Photography */}
           <div className="lg:col-span-7 order-1 lg:order-2 relative">
-            <Reveal delay={0.1} className="relative lg:pl-12">
-              <EditorialImage
-                src="/images/island-welcome.jpg"
-                alt="Curved laterite stone pathway shaded by coconut palms leading to Cat's Claw Home Stay"
-                aspectClass="aspect-[4/5] sm:aspect-[5/6] lg:aspect-[4/5] max-h-[660px]"
-                className="w-full lg:w-[86%] ml-auto"
-                sizes="(max-width: 1024px) 100vw, 48vw"
-              />
-              <div className="hidden md:block absolute left-0 -bottom-8 w-[38%] max-w-[250px] p-2.5 bg-warm-ivory border border-soft-beige">
+            <Reveal delay={0.1} subtleScale className="relative lg:pl-12">
+              <FlowParallax offset={14}>
                 <EditorialImage
-                  src="/images/villa-estate.jpg"
-                  alt="Backwater heritage architecture and grounds"
-                  aspectClass="aspect-[3/4]"
-                  sizes="250px"
+                  src="/images/property/bamboo-pergola.jpg"
+                  alt="Shaded bamboo and palm garden pergola walkway at Cascade Island"
+                  aspectClass="aspect-[4/5] sm:aspect-[5/6] lg:aspect-[4/5] max-h-[660px]"
+                  className="w-full lg:w-[86%] ml-auto"
+                  sizes="(max-width: 1024px) 100vw, 48vw"
                 />
-              </div>
+              </FlowParallax>
+              <FlowParallax
+                offset={-20}
+                className="hidden md:block absolute left-0 -bottom-8 w-[38%] max-w-[250px]"
+              >
+                <div className="p-2.5 bg-warm-ivory border border-soft-beige">
+                  <EditorialImage
+                    src="/images/property/laterite-archway.jpg"
+                    alt="Laterite-stone and clay-tile Kerala entrance archway at Cascade Island"
+                    aspectClass="aspect-[3/4]"
+                    sizes="250px"
+                  />
+                </div>
+              </FlowParallax>
             </Reveal>
           </div>
         </div>

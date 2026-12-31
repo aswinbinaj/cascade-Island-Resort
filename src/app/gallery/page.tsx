@@ -6,8 +6,8 @@ import { createPageMetadata } from "@/lib/metadata";
 export const metadata = createPageMetadata({
   title: "Gallery",
   description:
-    "Explore the visual mood and architectural atmosphere inspiring Cascade Island across accommodation, dining, water, and nature.",
-  image: "/images/hero-backwater.jpg",
+    "Explore real photographs of Cat's Claw Home Stay, Cascade Island backwaters, dining hall, kayaks, mangrove trails, and surroundings.",
+  image: "/images/property/lagoon-aerial.jpg",
 });
 
 export default function GalleryPage() {
@@ -20,13 +20,13 @@ export default function GalleryPage() {
             Light, Water &amp; Timber
           </>
         }
-        description="A curated visual preview illustrating the serene aesthetic direction of Cascade Island."
-        image="/images/exp-kayaking.jpg"
-        imageAlt="Narrow Kerala backwater canal shaded by overhanging palms in morning light"
+        description="Real photographs of Cat's Claw Home Stay, the backwater surroundings, dining spaces, kayaks, and mangrove walkways at Cascade Island."
+        image="/images/property/river-palms-view.jpg"
+        imageAlt="Elevated palm-framed view across the backwaters at Cascade Island"
         compact
       />
       <div className="editorial-container pt-8">
-        <DemoNotice message="Illustrative photography placeholder set — actual on-property photographs of Cascade Island will replace these images once provided." />
+        <DemoNotice message="Property, room, dining-space, kayak, and backwater photos are real photographs from Cascade Island & Cat's Claw Home Stay. Plated food-dish photos are illustrative until dish photographs are supplied." />
       </div>
       <GalleryClient />
     </>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { EXPERIENCES } from "@/data/experiences";
 import { EditorialImage } from "@/components/ui/EditorialImage";
+import { FlowParallax } from "@/components/ui/FlowParallax";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -37,18 +38,25 @@ export function ExperiencesSection() {
               >
                 <Reveal
                   delay={0.05}
+                  subtleScale
                   className={reverse ? "lg:col-span-7 lg:order-2" : "lg:col-span-7"}
                 >
-                  <Link href={`/experiences/${exp.slug}`} className="block group">
-                    <EditorialImage
-                      src={exp.heroImage}
-                      alt={exp.title}
-                      aspectClass={idx === 1 ? "aspect-[4/3] md:aspect-[5/4]" : "aspect-[16/10]"}
-                      imageClassName="group-hover:scale-[1.03]"
-                      className="bg-forest-deep"
-                      sizes="(max-width: 1024px) 100vw, 55vw"
-                    />
-                  </Link>
+                  <FlowParallax offset={14}>
+                    <Link href={`/experiences/${exp.slug}`} className="block group">
+                      <EditorialImage
+                        src={exp.heroImage}
+                        alt={exp.title}
+                        aspectClass={idx === 1 ? "aspect-[4/3] md:aspect-[5/4]" : "aspect-[16/10]"}
+                        imageClassName={
+                          exp.slug === "backwater-kayaking"
+                            ? "object-[center_82%] group-hover:scale-[1.03]"
+                            : "group-hover:scale-[1.03]"
+                        }
+                        className="bg-forest-deep"
+                        sizes="(max-width: 1024px) 100vw, 55vw"
+                      />
+                    </Link>
+                  </FlowParallax>
                 </Reveal>
 
                 <Reveal

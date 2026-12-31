@@ -263,7 +263,7 @@ export function BookingFlow() {
         selection.bookingType === "entire-resort"
           ? "/images/rooms/room-grey-spacious.jpg"
           : selection.bookingType === "day-visit"
-            ? "/images/exp-houseboat.jpg"
+            ? "/images/property/fishing-net-dusk.jpg"
             : "/images/rooms/room-blue-king-ac.jpg",
       includeBoating: selection.includeBoating,
       boatingExtraPeople: selection.boatingExtraPeople,
@@ -687,8 +687,8 @@ export function BookingFlow() {
                   >
                     <div className="md:col-span-5">
                       <EditorialImage
-                        src="/images/exp-houseboat.jpg"
-                        alt="Kerala backwater boating"
+                        src="/images/property/fishing-net-dusk.jpg"
+                        alt="Traditional fishing net and calm backwater boating at Cascade Island"
                         aspectClass="aspect-[16/10] md:aspect-auto md:h-full"
                       />
                     </div>
@@ -750,8 +750,8 @@ export function BookingFlow() {
                   >
                     <div className="md:col-span-5">
                       <EditorialImage
-                        src="/images/exp-kayaking.jpg"
-                        alt="Calm backwater canal kayaking"
+                        src="/images/property/kayaks-shore.jpg"
+                        alt="Kayaks beside shaded mangroves at Cascade Island"
                         aspectClass="aspect-[16/10] md:aspect-auto md:h-full"
                       />
                     </div>

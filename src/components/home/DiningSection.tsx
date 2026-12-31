@@ -32,25 +32,25 @@ export function DiningSection() {
           <div className="lg:col-span-7 space-y-6">
             <Reveal>
               <EditorialImage
-                src="/images/dining-waterfront.jpg"
-                alt="Cascade Island on-site waterfront restaurant"
-                aspectClass="aspect-[16/10]"
+                src="/images/property/dining-hall.jpg"
+                alt="Panoramic covered dining hall at Cascade Island overlooking the backwaters"
+                aspectClass="aspect-[4/3]"
                 sizes="(max-width: 1024px) 100vw, 55vw"
               />
             </Reveal>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <Reveal delay={0.08}>
                 <EditorialImage
-                  src="/images/cuisine-kerala-feast.jpg"
-                  alt="Fresh grilled fish and coastal Kerala seafood feast"
+                  src="/images/property/courtyard-huts.jpg"
+                  alt="Tiled-roof courtyard dining huts framed by coconut palm fronds at Cascade Island"
                   aspectClass="aspect-[4/3]"
                   sizes="(max-width: 640px) 100vw, 28vw"
                 />
               </Reveal>
               <Reveal delay={0.14}>
                 <EditorialImage
-                  src="/images/cuisine-seafood-dessert.jpg"
-                  alt="Chilled desserts and refreshments"
+                  src="/images/cuisine-kerala-feast.jpg"
+                  alt="Illustrative Kerala coastal seafood feast"
                   aspectClass="aspect-[4/3]"
                   sizes="(max-width: 640px) 100vw, 28vw"
                 />

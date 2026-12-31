@@ -15,7 +15,7 @@ export default function CancellationPolicyPage() {
         eyebrow="Reservations Framework"
         title="Booking & Cancellation Policy"
         description="Illustrative modification and cancellation terms pending confirmation before live launch."
-        image="/images/hero-backwater.jpg"
+        image="/images/property/lagoon-aerial.jpg"
         imageAlt="Cascade Island tranquil water view"
         compact
       />

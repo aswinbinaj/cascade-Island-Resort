@@ -10,7 +10,7 @@ export const metadata = createPageMetadata({
   title: "Facilities",
   description:
     "Explore proposed resort amenities and tranquil island spaces designed for rest, dining, and celebration at Cascade Island.",
-  image: "/images/villa-lagoon.jpg",
+  image: "/images/property/lagoon-aerial.jpg",
 });
 
 export default function FacilitiesPage() {
@@ -24,8 +24,8 @@ export default function FacilitiesPage() {
           </>
         }
         description="Minimal architectural amenities framed by tropical canopy and calm backwater horizons."
-        image="/images/villa-lagoon.jpg"
-        imageAlt="Infinity pool and teak deck overlooking serene Kerala backwaters"
+        image="/images/property/lagoon-aerial.jpg"
+        imageAlt="Calm emerald Kerala backwaters framed by mangroves at Cascade Island"
       />
 
       <section className="section-pad surface-paper">

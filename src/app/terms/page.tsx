@@ -15,7 +15,7 @@ export default function TermsPage() {
         eyebrow="Legal"
         title="Terms & Conditions"
         description="Preview terms clarifying illustrative content, placeholder photography, and non-transactional functionality."
-        image="/images/hero-backwater.jpg"
+        image="/images/property/lagoon-aerial.jpg"
         imageAlt="Cascade Island tranquil water view"
         compact
       />

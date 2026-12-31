@@ -17,7 +17,7 @@ export default function BookingPage() {
         eyebrow="Cat's Claw Home Stay · Reservations"
         title="Book Your Stay & Activities"
         description="3 well-maintained King Size AC rooms (12 × 12 ft) · ₹2,500 / night + GST · Check-in 2:00 PM · Check-out 12:00 PM."
-        image="/images/hero-backwater.jpg"
+        image="/images/property/lagoon-aerial.jpg"
         imageAlt="Cascade Island backwater sanctuary"
         compact
       />

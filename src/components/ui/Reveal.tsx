@@ -10,14 +10,16 @@ interface RevealProps {
   delay?: number;
   y?: number;
   duration?: number;
+  subtleScale?: boolean;
 }
 
 export function Reveal({
   children,
   className,
   delay = 0,
-  y = 20,
-  duration = 0.72,
+  y = 24,
+  duration = 0.85,
+  subtleScale = false,
 }: RevealProps) {
   const prefersReduced = useReducedMotion();
 
@@ -27,13 +29,13 @@ export function Reveal({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, y, scale: subtleScale ? 0.98 : 1 }}
+      whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={{ once: true, amount: "some" }}
       transition={{
         duration,
         delay,
-        ease: [0.22, 1, 0.36, 1],
+        ease: [0.19, 1, 0.22, 1],
       }}
       className={cn(className)}
     >

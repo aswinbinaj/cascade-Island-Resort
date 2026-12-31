@@ -11,8 +11,8 @@ import { formatInr } from "@/lib/utils";
 export const metadata = createPageMetadata({
   title: "Experiences",
   description:
-    "Explore backwater cruises, canal kayaking, wellness rituals, and cultural evenings proposed for Cascade Island.",
-  image: "/images/exp-houseboat.jpg",
+    "Explore backwater boating, kayaking, and on-site dining at Cat's Claw Home Stay, Cascade Island.",
+  image: "/images/property/jetty-sunset.jpg",
 });
 
 export default function ExperiencesPage() {
@@ -26,8 +26,8 @@ export default function ExperiencesPage() {
           </>
         }
         description="Unforgettable hours shaped by tranquil waterways, coastal wellness, heirloom music, and lantern-lit evenings."
-        image="/images/exp-houseboat.jpg"
-        imageAlt="Restored Kerala wooden vessel cruising calm emerald backwaters"
+        image="/images/property/jetty-sunset.jpg"
+        imageAlt="Sunlit backwater channel and floating boat jetty at Cascade Island"
       />
 
       <section className="section-pad surface-paper">
@@ -50,8 +50,12 @@ export default function ExperiencesPage() {
                       <EditorialImage
                         src={exp.heroImage}
                         alt={exp.title}
-                        aspectClass="aspect-[16/10]"
-                        imageClassName="group-hover:scale-[1.03]"
+                        aspectClass="aspect-[4/3]"
+                        imageClassName={
+                          exp.slug === "backwater-kayaking"
+                            ? "object-[center_82%] group-hover:scale-[1.03]"
+                            : "group-hover:scale-[1.03]"
+                        }
                       />
                     </Link>
                   </Reveal>
@@ -77,13 +81,21 @@ export default function ExperiencesPage() {
                       {exp.shortDescription}
                     </p>
                     <p className="mt-5 text-[0.88rem] text-muted-grey">
-                      From{" "}
-                      <span className="type-price text-[1.15rem] text-midnight-navy">
-                        {formatInr(exp.samplePriceInr)}
-                      </span>{" "}
-                      <span className="font-sans text-[0.76rem] text-muted-grey">
-                        {exp.priceUnit}
-                      </span>
+                      {exp.samplePriceInr > 0 ? (
+                        <>
+                          From{" "}
+                          <span className="type-price text-[1.15rem] text-midnight-navy">
+                            {formatInr(exp.samplePriceInr)}
+                          </span>{" "}
+                          <span className="font-sans text-[0.76rem] text-muted-grey">
+                            {exp.priceUnit}
+                          </span>
+                        </>
+                      ) : (
+                        <span className="font-sans text-[0.88rem] text-midnight-navy font-medium">
+                          {exp.priceUnit}
+                        </span>
+                      )}
                     </p>
                     <div className="mt-6">
                       <Link

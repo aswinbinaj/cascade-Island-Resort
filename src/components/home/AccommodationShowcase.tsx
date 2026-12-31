@@ -23,7 +23,7 @@ import { formatInr } from "@/lib/utils";
 
 export function AccommodationShowcase() {
   return (
-    <section className="section-pad bg-pure-white border-y border-soft-beige">
+    <section className="section-pad surface-flow-to-white">
       <div className="editorial-container">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <SectionHeading

@@ -44,8 +44,8 @@ export function HeroSection() {
       >
         {prefersReduced ? (
           <Image
-            src="/images/hero-backwater.jpg"
-            alt="Secluded Kerala-inspired private island sanctuary overlooking calm backwaters at dusk"
+            src="/images/property/lagoon-aerial.jpg"
+            alt="Calm emerald Kerala backwaters framed by mangroves at Cascade Island"
             fill
             priority
             sizes="100vw"
@@ -59,14 +59,14 @@ export function HeroSection() {
             loop
             playsInline
             preload="auto"
-            poster="/images/hero-backwater.jpg"
+            poster="/images/property/lagoon-aerial.jpg"
             aria-label="Aerial view of a tranquil tropical island surrounded by calm waters"
             className="w-full h-full object-cover object-[62%_center] md:object-center scale-[1.02]"
           >
             <source src="/videos/hero-backwater-first.mp4" type="video/mp4" />
             <Image
-              src="/images/hero-backwater.jpg"
-              alt="Secluded Kerala-inspired private island sanctuary overlooking calm backwaters"
+              src="/images/property/lagoon-aerial.jpg"
+              alt="Calm emerald Kerala backwaters framed by mangroves at Cascade Island"
               fill
               priority
               sizes="100vw"

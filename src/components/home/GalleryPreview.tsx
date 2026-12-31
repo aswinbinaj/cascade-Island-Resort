@@ -11,14 +11,17 @@ import { Reveal } from "@/components/ui/Reveal";
 
 export function GalleryPreview() {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
-  const preview = [
-    GALLERY_IMAGES[0], // real blue king AC room
-    GALLERY_IMAGES[12], // coastal seafood feast
-    GALLERY_IMAGES[7], // real palm-tile bathroom
-    GALLERY_IMAGES[13], // kayaking
-    GALLERY_IMAGES[5], // real window seating
-    GALLERY_IMAGES[14], // boating
+  const previewIds = [
+    "gal-prop-lagoon",
+    "gal-prop-kayaks",
+    "gal-prop-dining",
+    "gal-room-1",
+    "gal-prop-net",
+    "gal-prop-archway",
   ];
+  const preview = previewIds
+    .map((id) => GALLERY_IMAGES.find((img) => img.id === id))
+    .filter((img): img is (typeof GALLERY_IMAGES)[number] => Boolean(img));
 
   return (
     <section className="section-pad surface-paper">

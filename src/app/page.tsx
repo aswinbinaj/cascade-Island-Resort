@@ -9,6 +9,7 @@ import { EventsSection } from "@/components/home/EventsSection";
 import { GalleryPreview } from "@/components/home/GalleryPreview";
 import { OffersSection } from "@/components/home/OffersSection";
 import { FinalCtaSection } from "@/components/home/FinalCtaSection";
+import { SectionWave } from "@/components/ui/SectionWave";
 
 export default function HomePage() {
   return (
@@ -17,12 +18,17 @@ export default function HomePage() {
       <AvailabilityBar />
       <WelcomeSection />
       <AccommodationShowcase />
+      <SectionWave from="#FFFFFF" to="#163026" />
       <ExperiencesSection />
+      <SectionWave from="#163026" to="#F8F5EE" flip />
       <DiningSection />
       <FacilitiesSection />
+      <SectionWave from="#FFFFFF" to="#06172E" />
       <EventsSection />
+      <SectionWave from="#06172E" to="#F8F5EE" flip />
       <GalleryPreview />
       <OffersSection />
+      <SectionWave from="#FFFFFF" to="#06172E" />
       <FinalCtaSection />
     </>
   );

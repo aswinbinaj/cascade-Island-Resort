@@ -26,7 +26,7 @@ export const BOOKING_ADDONS: BookingAddOn[] = [
     priceInr: 500,
     unitLabel: "₹500 + GST min (+₹100 + GST / extra person)",
     pricingMode: "per_stay",
-    image: "/images/exp-houseboat.jpg",
+    image: "/images/property/fishing-net-dusk.jpg",
   },
   {
     id: "addon-kayaking",
@@ -38,7 +38,7 @@ export const BOOKING_ADDONS: BookingAddOn[] = [
     priceInr: 200,
     unitLabel: "₹200 per person",
     pricingMode: "per_guest",
-    image: "/images/exp-kayaking.jpg",
+    image: "/images/property/kayaks-shore.jpg",
   },
 ];
 
